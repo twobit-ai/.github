@@ -8,5 +8,6 @@ Two Bit is a B2B data API for people and company data: search 800M+ people and 1
 - **Examples:** [twobit-ai/twobit-api](https://github.com/twobit-ai/twobit-api) has curl and Python examples.
 - **MCP server:** `https://api.twobit.ai/mcp`, listed in the MCP Registry as `ai.twobit/twobit`. Setup at [twobit.ai/mcp](https://twobit.ai/mcp).
 - **Choosing an API:** [guides](https://twobit.ai/guides) and [comparisons with other B2B data APIs](https://twobit.ai/compare).
+- **Publications:** [B2B Data Review](https://b2bdatareview.com/) (provider freshness benchmarks), [Enrichment API Handbook](https://enrichmentapihandbook.com/) (developer guides, MCP setup, and live-refresh calculator), and [GTM Engineering Weekly](https://gtmengineeringweekly.com/) (CRM job-change and hiring-signal workflows).
 
 Contact: hi@twobit.ai
